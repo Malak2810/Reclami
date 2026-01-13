@@ -1,0 +1,46 @@
+#footer{
+    background-color: #cdb4db;
+    margin: 0;
+}
+
+.logo{
+    margin-left: 75px !important;
+    height: 150px;
+    width: 150px;
+    margin: 25px;
+    mix-blend-mode: multiply;
+    align-items: center;
+    display: flex;
+
+}
+.contact{
+    margin: 15px;
+    font-size: 20px;
+    text-decoration: none;
+    align-items: flex-end;
+    display: flex;
+    flex-direction: column;
+    margin-right: 80px;
+    padding: 15px 0px;
+    
+}
+.contact ul{
+    list-style: none;
+    padding: 20px 0px;
+    margin-bottom: 0px;
+    
+}
+.contact li,a{
+    color: black;
+}
+.contact i{
+    margin-right: 20px;
+
+}
+#ownership{
+    background-color: lightgray;
+    margin: 0;
+}
+#ownership p{
+ margin-bottom: 0;
+}

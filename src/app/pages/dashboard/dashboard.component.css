@@ -1,0 +1,17 @@
+.carousel{
+    margin-top: 15px;
+}
+.reclamation{
+    width: 400px;
+    margin: 25px auto;
+}
+.pagination{
+margin: 25px auto;
+}
+.reclamation-s{
+    list-style: none;
+}
+.reclamation-s i{
+    margin-right: 10px;
+    color: #BA68C8;
+}

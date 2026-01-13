@@ -1,0 +1,72 @@
+#details{
+    width: 600px;
+    margin-top: 85px;
+    margin-left: 50px;
+    min-width: 500px ;
+}
+#carousel{
+    padding: 100px;
+    min-width: 700px ;
+    max-width: 700px;
+}
+.reclamation-s{
+    list-style: none;
+    padding-left: 0px;
+}
+.reclamation-s i{
+    margin-right: 10px;
+    color: #BA68C8;
+}
+.description p{
+    margin-top: 0px;
+    padding-top: 0px;
+    margin-left: 30px;
+    font-size: large;
+    background-color: lightgray;
+    border-radius: 20px;
+    min-height: 200px;
+    max-width: 500px;
+    color: black;
+    padding: 10px;
+}
+.description h3{
+    margin-left: 30px;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+    font-size: 20px;
+    font-weight: bold;
+    max-width: 500px;
+    color: black;
+    padding: 10px;
+}
+.avatar{
+    border-radius: 50px;
+    margin-top: 50px;
+    width: 250px;
+    margin: 25px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+.information{
+    font-size: large;
+    margin: 25px;
+    padding: 10px;
+}
+.col {
+    overflow-y: hidden;
+}
+
+.carousel {
+    overflow-y: hidden !important;
+}
+
+.carousel-inner {
+    overflow-y: hidden !important;
+}
+
+.mdb-carousel {
+    overflow-y: hidden !important;
+}
+
